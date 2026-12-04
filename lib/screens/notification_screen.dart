@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:omalin_mobprog/widgets/notification_widget.dart';
+import 'package:omalin_mobprog/widgets/custom_info.dart';
 
 class NotificationScreen extends StatefulWidget {
  const NotificationScreen({super.key});
@@ -15,69 +15,142 @@ class _NotificationScreenState extends State<NotificationScreen> {
      width: ScreenUtil().screenWidth,
      child: ListView(
        children: [
-         NotificationWidget(
+         CustomInfo(
            description: 'Sample description',
            post: 'Sample Post',
            name: 'Sample Name',
-         ), // NotificationWidget
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
+         ), // CustomInfo
          Divider(),
-          NotificationWidget(
+          CustomInfo(
            description: 'Sample description',
            post: 'Sample Post',
            name: 'Sample Name',
-         ), // Noti
-          NotificationWidget(
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
+         ), // CustomInfo
+          CustomInfo(
            description: 'Sample description',
            post: 'Sample Post',
            name: 'Sample Name',
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
          ),
-         NotificationWidget(
+         CustomInfo(
            description: 'Sample description',
            post: 'Sample Post',
            name: 'Sample Name',
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
          ),
-         NotificationWidget(
+         CustomInfo(
            description: 'Sample description',
            post: 'Sample Post',
            name: 'Sample Name',
-         ), // NotificationWidget
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
+         ), // CustomInfo
          Divider(),
-          NotificationWidget(
+          CustomInfo(
            description: 'Sample description',
            post: 'Sample Post',
            name: 'Sample Name',
-         ), // Noti
-          NotificationWidget(
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
+         ), // CustomInfo
+          CustomInfo(
            description: 'Sample description',
            post: 'Sample Post',
            name: 'Sample Name',
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
          ),
-         NotificationWidget(
+         CustomInfo(
            description: 'Sample description',
            post: 'Sample Post',
            name: 'Sample Name',
-         ), // Not
-         NotificationWidget(
-           description: 'Sample description',
-           post: 'Sample Post',
-           name: 'Sample Name',
-         ), // NotificationWidget
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
+         ), // CustomInfo
          Divider(),
-          NotificationWidget(
+          CustomInfo(
            description: 'Sample description',
            post: 'Sample Post',
            name: 'Sample Name',
-         ), // Noti
-          NotificationWidget(
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
+         ), // CustomInfo
+         Divider(),
+          CustomInfo(
+           description: 'I AM WHO I AM',
+           post: 'Sample Post',
+           name: 'Sample Name',
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
+         ), // CustomInfo
+          CustomInfo(
            description: 'Sample description',
            post: 'Sample Post',
            name: 'Sample Name',
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
          ),
-         NotificationWidget(
+         CustomInfo(
            description: 'Sample description',
            post: 'Sample Post',
            name: 'Sample Name',
-         ), // Not // NotificationWidget
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
+           ), // CustomInfo
+          CustomInfo(
+           description: 'Sample description',
+           post: 'Sample Post',
+           name: 'Sample Name',
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
+         ),
+         CustomInfo(
+           description: 'Sample description',
+           post: 'Sample Post',
+           name: 'Sample Name',
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
+           ), // CustomInfo
+          CustomInfo(
+           description: 'Sample description',
+           post: 'Sample Post',
+           name: 'Sample Name',
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
+         ),
+         CustomInfo(
+           description: 'Sample description',
+           post: 'Sample Post',
+           name: 'Sample Name',
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
+           ), // CustomInfo
+          CustomInfo(
+           description: 'Sample description',
+           post: 'Sample Post',
+           name: 'Sample Name',
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
+         ),
+         CustomInfo(
+           description: 'Sample description',
+           post: 'Sample Post',
+           name: 'Sample Name',
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
+           ), // CustomInfo
+          CustomInfo(
+           description: 'Sample description',
+           post: 'Sample Post',
+           name: 'Sample Name',
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
+         ),
+         CustomInfo(
+           description: 'Sample description',
+           post: 'Sample Post',
+           name: 'Sample Name',
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
+           ), // CustomInfo
+          CustomInfo(
+           description: 'Sample description',
+           post: 'Sample Post',
+           name: 'Sample Name',
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
+         ),
+         CustomInfo(
+           description: 'Sample description',
+           post: 'Sample Post',
+           name: 'Sample Name',
+           avatarImage: 'https://api.dicebear.com/9.x/avataaars/png?seed=Sample',
+         ), // CustomInfo
        ],
      ), // Column
    ); // Container

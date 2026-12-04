@@ -3,6 +3,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:omalin_mobprog/constants.dart';
 import 'package:omalin_mobprog/screens/newsfeed_screen.dart';
 import 'package:omalin_mobprog/screens/notification_screen.dart';
+import 'package:omalin_mobprog/screens/profile_screen.dart';
 import 'package:omalin_mobprog/widgets/custom_text.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -42,6 +43,7 @@ class _HomeScreenState extends State<HomeScreen> {
         children: const [
           NewsfeedScreen(),
           NotificationScreen(),
+          ProfileScreen(),
         ],
         onPageChanged: (page) {
           setState(() {
